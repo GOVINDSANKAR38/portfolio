@@ -92,7 +92,8 @@ export default function Hero() {
           <img
             src="/profile.jpg"
             alt="Profile"
-            className="w-80 h-80 rounded-full border-4 border-cyan-400 shadow-2xl object-cover"
+            className="w-64 h-64 rounded-full border-4 border-cyan-400 shadow-2xl object-cover"
+  style={{ objectPosition: "center 15%" }}
           />
 
         </motion.div>
